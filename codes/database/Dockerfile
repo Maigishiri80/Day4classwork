@@ -1,11 +1,13 @@
-FROM postgres:15-alpine
+FROM  postgres:15-alpline 
 
-# Copy initialization script
-COPY init-database.sql /docker-entrypoint-initdb.d/
+COPY init-database.sql /dcoker-entrypoint.initdb.d/
 
-# Set environment variables
-ENV POSTGRES_DB=nimc_db
+#set enviroment variables
+
 ENV POSTGRES_USER=nimc_user
+
+ENV POSTGRES_DB=nimc_db
+
 ENV POSTGRES_PASSWORD=nimc_password
 
 EXPOSE 5432
